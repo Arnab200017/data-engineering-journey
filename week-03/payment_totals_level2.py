@@ -1,4 +1,3 @@
-
 from pathlib import Path
 
 data_file = Path(__file__).resolve().parents[2] / "ostad-de-bootcamp" / "module-02" / "data" / "raw_sales.txt"
@@ -11,7 +10,7 @@ totals = {}
 counts = {}
 
 def taka(amount):
-    return f"৳ {amount:,.2f}"
+    return f" ৳ {amount:,.2f}"
 
 def clean_amount(text):
     amount_text = text.replace("৳", "").replace(",", "").strip()
@@ -44,7 +43,7 @@ for line in data.splitlines():
     print("----------------")
 
 for payment, amount in totals.items():
-    print(f"{payment:<20} {counts[payment]} টা   {taka(amount)}")
+    print(f"{payment:<16} {counts[payment]} টা   {taka(amount)}")
 
 grand_total = sum(totals.values())
 print(f"\nIN TOTAL: {taka(grand_total)}")

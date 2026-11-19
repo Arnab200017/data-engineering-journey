@@ -1,3 +1,5 @@
+def read_lines(path):
+    return path.read_text(encoding="utf-8").splitlines()
 
 def clean_amount(text):
     amount_text = text.replace("৳", "").replace(",", "").strip()
@@ -5,11 +7,7 @@ def clean_amount(text):
 
 
 def taka(amount):
-    return f"৳ {amount:,.2f}"
-
-
-def read_lines(path):
-    return path.read_text(encoding="utf-8").splitlines()
+    return f" ৳ {amount:,.2f}"
 
 
 if __name__ == "__main__":
