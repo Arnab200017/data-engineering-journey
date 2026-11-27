@@ -1,0 +1,44 @@
+{
+    "total_records": 16,
+    "total_products": 9,
+    "grand_total": 8785.0,
+    "top_product": "Miniket Chal 5kg",
+    "product_summary": {
+        "Miniket Chal 5kg": {
+            "orders": 4,
+            "total_amount": 4341.75
+        },
+        "Soybean Oil 2L": {
+            "orders": 2,
+            "total_amount": 1050.0
+        },
+        "Dim 12pc": {
+            "orders": 2,
+            "total_amount": 441.75
+        },
+        "Doodh 1L": {
+            "orders": 2,
+            "total_amount": 651.0
+        },
+        "Broiler Murgi 1kg": {
+            "orders": 2,
+            "total_amount": 609.0
+        },
+        "Alu 2kg": {
+            "orders": 1,
+            "total_amount": 207.75
+        },
+        "Chaa Pata 400g": {
+            "orders": 1,
+            "total_amount": 232.25
+        },
+        "Peyaj 1kg": {
+            "orders": 1,
+            "total_amount": 146.5
+        },
+        "Apel 1kg": {
+            "orders": 1,
+            "total_amount": 1105.0
+        }
+    }
+}
