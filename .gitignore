@@ -1,8 +1,3 @@
-# এই ফাইলটা নিজের repo-তে .gitignore নামে রাখবেন
-# (নামের শুরুতে একটা ডট, কোনো extension নেই)
-#
-# বানানোর কমান্ড:
-#   cp module-02/templates/gitignore-template.txt .gitignore
 
 # Python
 .venv/
@@ -10,21 +5,27 @@ venv/
 __pycache__/
 *.pyc
 
-# গোপন জিনিস — এটা কখনো push করবেন না
+# Secrets - never push these
 .env
 *.key
 credentials.json
 
-# বড় data ফাইল
+# Large data files
 *.csv
 *.log
 *.parquet
 data/
 
-# সিস্টেমের আবর্জনা
+# Week 5: keep original input dataset
+!week-05/sales_week3_dirty.csv
+
+# Ignore generated Week 5 output
+week-05/output/
+
+# System files
 .DS_Store
 Thumbs.db
 
-# editor
+# Editors
 .vscode/
 .idea/
