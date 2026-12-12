@@ -29,3 +29,9 @@ Thumbs.db
 # Editors
 .vscode/
 .idea/
+
+
+# Week 06: include the assignment dataset
+!module-06/
+!module-06/data/
+!module-06/data/sales_week3.csv
